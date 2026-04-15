@@ -1,0 +1,31 @@
+# Entornos virtuales
+venv/
+.env/
+env/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+articulos/
+
+cleaned/
+
+# Archivos de configuración del entorno
+.python-version
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Archivos de entorno (variables sensibles)
+.env

@@ -1,0 +1,513 @@
+{
+  "total_articles": 124,
+  "total_chunks": 2238,
+  "total_annotations": 12343,
+  "annotations_per_label": {
+    "MODEL": 4364,
+    "TECHNIQUE": 2090,
+    "METRIC": 2683,
+    "APPLICATION": 589,
+    "DATASET": 227,
+    "ARCHITECTURE": 84,
+    "TECHNOLOGY": 2306
+  },
+  "chunks_with_zero_annotations": 317,
+  "articles_processed": [
+    {
+      "article": "art1",
+      "chunks": 12
+    },
+    {
+      "article": "art10",
+      "chunks": 10
+    },
+    {
+      "article": "art11",
+      "chunks": 10
+    },
+    {
+      "article": "art12",
+      "chunks": 9
+    },
+    {
+      "article": "art13",
+      "chunks": 12
+    },
+    {
+      "article": "art14",
+      "chunks": 15
+    },
+    {
+      "article": "art15",
+      "chunks": 6
+    },
+    {
+      "article": "art16",
+      "chunks": 8
+    },
+    {
+      "article": "art17",
+      "chunks": 7
+    },
+    {
+      "article": "art18",
+      "chunks": 7
+    },
+    {
+      "article": "art2",
+      "chunks": 10
+    },
+    {
+      "article": "art3",
+      "chunks": 34
+    },
+    {
+      "article": "art6",
+      "chunks": 11
+    },
+    {
+      "article": "art7",
+      "chunks": 14
+    },
+    {
+      "article": "art8",
+      "chunks": 20
+    },
+    {
+      "article": "art9",
+      "chunks": 29
+    },
+    {
+      "article": "PMC10133243_Bridging_clinic_and_wildlife_care_with_AI-powered_",
+      "chunks": 17
+    },
+    {
+      "article": "PMC10177203",
+      "chunks": 15
+    },
+    {
+      "article": "PMC10303014_Mammary_Glands_of_Women_Female_Dogs_and_Female_Rat",
+      "chunks": 36
+    },
+    {
+      "article": "PMC10319705_SFRP1_Expression_is_Inversely_Associated_With_Meta",
+      "chunks": 16
+    },
+    {
+      "article": "PMC10353108_The_landscape_of_PBMC_methylome_in_canine_mammary_",
+      "chunks": 21
+    },
+    {
+      "article": "PMC10546663_Human_basal-like_breast_cancer_is_represented_by_o",
+      "chunks": 22
+    },
+    {
+      "article": "PMC10570610_Training_and_validation_of_a_novel_non-invasive_im",
+      "chunks": 12
+    },
+    {
+      "article": "PMC10583479_Automated_diagnosis_of_7_canine_skin_tumors_using_",
+      "chunks": 13
+    },
+    {
+      "article": "PMC10815110_Hormone_Targeted_and_Combinational_Therapies_for_B",
+      "chunks": 28
+    },
+    {
+      "article": "PMC10854568",
+      "chunks": 11
+    },
+    {
+      "article": "PMC10864457_The_potential_application_of_artificial_intelligen",
+      "chunks": 19
+    },
+    {
+      "article": "PMC10909659_Machine_learning_determines_stemness_associated_wi",
+      "chunks": 9
+    },
+    {
+      "article": "PMC10930838_Review_of_Molecular_Technologies_for_Investigating",
+      "chunks": 48
+    },
+    {
+      "article": "PMC10931591",
+      "chunks": 35
+    },
+    {
+      "article": "PMC11083559",
+      "chunks": 25
+    },
+    {
+      "article": "PMC11126050_Clinical_Use_of_Molecular_Biomarkers_in_Canine_and",
+      "chunks": 72
+    },
+    {
+      "article": "PMC11209399",
+      "chunks": 29
+    },
+    {
+      "article": "PMC11256186_Vitamin_D_status_in_female_dogs_with_mammary_gland",
+      "chunks": 11
+    },
+    {
+      "article": "PMC11377509_Enhancing_electrochemical_detection_through_machin",
+      "chunks": 24
+    },
+    {
+      "article": "PMC11422627",
+      "chunks": 7
+    },
+    {
+      "article": "PMC11433869",
+      "chunks": 14
+    },
+    {
+      "article": "PMC11582713_Comparative_evaluation_of_collagen_modifications_i",
+      "chunks": 15
+    },
+    {
+      "article": "PMC11611825_Machine_learning-informed_liquid-liquid_phase_sepa",
+      "chunks": 18
+    },
+    {
+      "article": "PMC11657561",
+      "chunks": 28
+    },
+    {
+      "article": "PMC11659629_A_deep_learning_framework_deploying_segment_anythi",
+      "chunks": 19
+    },
+    {
+      "article": "PMC11718878",
+      "chunks": 16
+    },
+    {
+      "article": "PMC11816279",
+      "chunks": 17
+    },
+    {
+      "article": "PMC11860833",
+      "chunks": 28
+    },
+    {
+      "article": "PMC11861728",
+      "chunks": 29
+    },
+    {
+      "article": "PMC11874474",
+      "chunks": 12
+    },
+    {
+      "article": "PMC11874577_Nuclear_pleomorphism_in_canine_cutaneous_mast_cell",
+      "chunks": 27
+    },
+    {
+      "article": "PMC11924266",
+      "chunks": 29
+    },
+    {
+      "article": "PMC11938132",
+      "chunks": 25
+    },
+    {
+      "article": "PMC11948670-------",
+      "chunks": 15
+    },
+    {
+      "article": "PMC11964155",
+      "chunks": 18
+    },
+    {
+      "article": "PMC11990102_Androgen_Receptors_in_Human_Breast_Cancer_and_Fema",
+      "chunks": 22
+    },
+    {
+      "article": "PMC12061885",
+      "chunks": 13
+    },
+    {
+      "article": "PMC12085206",
+      "chunks": 10
+    },
+    {
+      "article": "PMC12116909_Differentiation_of_canine_and_feline_neoplasms_usi",
+      "chunks": 16
+    },
+    {
+      "article": "PMC12153816",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12183958",
+      "chunks": 16
+    },
+    {
+      "article": "PMC12185996",
+      "chunks": 10
+    },
+    {
+      "article": "PMC12197326",
+      "chunks": 9
+    },
+    {
+      "article": "PMC12208763",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12249022",
+      "chunks": 18
+    },
+    {
+      "article": "PMC12249720",
+      "chunks": 27
+    },
+    {
+      "article": "PMC12269917",
+      "chunks": 17
+    },
+    {
+      "article": "PMC12295298_Tumor-Associated_Macrophages_and_Collagen_Remodeli",
+      "chunks": 17
+    },
+    {
+      "article": "PMC12350829",
+      "chunks": 19
+    },
+    {
+      "article": "PMC12375963",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12378079",
+      "chunks": 14
+    },
+    {
+      "article": "PMC12390100",
+      "chunks": 29
+    },
+    {
+      "article": "PMC12390312",
+      "chunks": 16
+    },
+    {
+      "article": "PMC12394324_Development_of_a_deep_learning-based_automated_dia",
+      "chunks": 10
+    },
+    {
+      "article": "PMC12415696------------------",
+      "chunks": 16
+    },
+    {
+      "article": "PMC12427200",
+      "chunks": 15
+    },
+    {
+      "article": "PMC12474490_Comparative_Genetics_of_Canine_and_Human_Cancers",
+      "chunks": 17
+    },
+    {
+      "article": "PMC12493615",
+      "chunks": 25
+    },
+    {
+      "article": "PMC12547503_Pseudolaric_acid_B_induces_G2-M_phase_arrest_in_ca",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12561682_Beyond_Binary_A_Machine_Learning_Framework_for_Int",
+      "chunks": 27
+    },
+    {
+      "article": "PMC12568044",
+      "chunks": 31
+    },
+    {
+      "article": "PMC12569583",
+      "chunks": 15
+    },
+    {
+      "article": "PMC12573984",
+      "chunks": 19
+    },
+    {
+      "article": "PMC12581763",
+      "chunks": 10
+    },
+    {
+      "article": "PMC12604360",
+      "chunks": 29
+    },
+    {
+      "article": "PMC12609740",
+      "chunks": 10
+    },
+    {
+      "article": "PMC12612283",
+      "chunks": 35
+    },
+    {
+      "article": "PMC12680235",
+      "chunks": 11
+    },
+    {
+      "article": "PMC12708286_Development_and_validation_of_a_machine_learning-d",
+      "chunks": 25
+    },
+    {
+      "article": "PMC12729881_Diagnostic_Imaging_Features_of_Mammary_Gland_Tumor",
+      "chunks": 24
+    },
+    {
+      "article": "PMC12745073",
+      "chunks": 18
+    },
+    {
+      "article": "PMC12783611",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12794710",
+      "chunks": 16
+    },
+    {
+      "article": "PMC12817679_The_application_of_artificial_intelligence_in_vete",
+      "chunks": 22
+    },
+    {
+      "article": "PMC12825649",
+      "chunks": 12
+    },
+    {
+      "article": "PMC12838335",
+      "chunks": 28
+    },
+    {
+      "article": "PMC12840502",
+      "chunks": 14
+    },
+    {
+      "article": "PMC12852969",
+      "chunks": 13
+    },
+    {
+      "article": "PMC12852972",
+      "chunks": 24
+    },
+    {
+      "article": "PMC12852980",
+      "chunks": 21
+    },
+    {
+      "article": "PMC12875756",
+      "chunks": 8
+    },
+    {
+      "article": "PMC12882984",
+      "chunks": 13
+    },
+    {
+      "article": "PMC12890635_Establishment_and_characterization_of_primary_epit",
+      "chunks": 17
+    },
+    {
+      "article": "PMC2670324_Comparative_expression_pathway_analysis_of_human_a",
+      "chunks": 25
+    },
+    {
+      "article": "PMC2740828_Diverse_bone_morphogenetic_protein_expression_prof",
+      "chunks": 11
+    },
+    {
+      "article": "PMC3514346_A_role_of_ghrelin_in_canine_mammary_carcinoma_cell",
+      "chunks": 18
+    },
+    {
+      "article": "PMC4861258_Genome-Wide_Analysis_Identifies_Germ-Line_Risk_Fac",
+      "chunks": 21
+    },
+    {
+      "article": "PMC6171873_The_effect_of_naltrexone_as_a_carboplatin_chemothe",
+      "chunks": 14
+    },
+    {
+      "article": "PMC6336845_Methylation_of_LINE-1_in_cell-free_DNA_serves_as_a",
+      "chunks": 5
+    },
+    {
+      "article": "PMC6814212_The_estrogen_effect_clinical_and_histopathological",
+      "chunks": 22
+    },
+    {
+      "article": "PMC7099087_Differential_stromal_reprogramming_in_benign_and_m",
+      "chunks": 10
+    },
+    {
+      "article": "PMC7337553_A_deep_learning-based_automated_diagnostic_system_",
+      "chunks": 6
+    },
+    {
+      "article": "PMC7367841_Cross-species_oncogenic_signatures_of_breast_cance",
+      "chunks": 22
+    },
+    {
+      "article": "PMC7552647_A_Statistical_Analysis_of_Risk_Factors_and_Biologi",
+      "chunks": 14
+    },
+    {
+      "article": "PMC7699627_A_completely_annotated_whole_slide_image_dataset_o",
+      "chunks": 11
+    },
+    {
+      "article": "PMC7781914_Common_plasma_protein_marker_LCAT_in_aggressive_hu",
+      "chunks": 7
+    },
+    {
+      "article": "PMC8152340_Vitamin_D_receptor_VDR_expression_in_different_mol",
+      "chunks": 15
+    },
+    {
+      "article": "PMC8722307_Malignancy_prediction_of_cutaneous_and_subcutaneou",
+      "chunks": 14
+    },
+    {
+      "article": "PMC8779832_Comparison_between_Histological_Features_and_Strai",
+      "chunks": 14
+    },
+    {
+      "article": "PMC8928234_Computer-assisted_mitotic_count_using_a_deep_learn",
+      "chunks": 27
+    },
+    {
+      "article": "PMC9032658_Non-Exosomal_and_Exosome-Derived_miRNAs_as_Promisi",
+      "chunks": 32
+    },
+    {
+      "article": "PMC9210832_A_novel_cross-species_differential_tumor_classific",
+      "chunks": 10
+    },
+    {
+      "article": "PMC9325225_Reproducibility_and_Feasibility_of_Classification_",
+      "chunks": 18
+    },
+    {
+      "article": "PMC9433360_Comparative_analysis_of_the_molecular_subtype_land",
+      "chunks": 16
+    },
+    {
+      "article": "PMC9614008_A_living_biobank_of_canine_mammary_tumor_organoids",
+      "chunks": 15
+    },
+    {
+      "article": "PMC9694576_Artificial_intelligence_to_guide_precision_antican",
+      "chunks": 20
+    },
+    {
+      "article": "PMC9863346",
+      "chunks": 14
+    },
+    {
+      "article": "PMC9898911_Establishment_and_characterization_of_canine_mamma",
+      "chunks": 25
+    }
+  ]
+}

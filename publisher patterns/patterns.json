@@ -1,0 +1,49 @@
+{
+  "_comment": "Publisher-specific cleaning patterns. Add new patterns here, not in code.",
+  "patterns": [
+    {
+      "name": "springer_copyright",
+      "regex": "©\\s*\\d{4}\\s*Springer.*?(?:\\n|$)",
+      "replacement": "",
+      "ignorecase": true
+    },
+    {
+      "name": "elsevier_license",
+      "regex": "(?:Crown Copyright|Published by Elsevier).*?(?:All rights reserved\\.?)",
+      "replacement": "",
+      "ignorecase": true,
+      "dotall": true
+    },
+    {
+      "name": "oxford_press",
+      "regex": "Published by Oxford University Press.*?(?:\\n|$)",
+      "replacement": "",
+      "ignorecase": true
+    },
+    {
+      "name": "bmc_open_access",
+      "regex": "(?:This article is|Open Access).*?Creative Commons.*?(?:\\.|\\n)",
+      "replacement": "",
+      "ignorecase": true,
+      "dotall": true
+    },
+    {
+      "name": "slas_technology",
+      "regex": "SLAS\\s+(?:Technology|Discovery).*?(?:\\n|$)",
+      "replacement": "",
+      "ignorecase": true
+    },
+    {
+      "name": "article_id_line",
+      "regex": "^\\s*(?:Article|Paper)\\s*(?:ID|No\\.?|#)\\s*[:\\s]\\S+.*$",
+      "replacement": "",
+      "ignorecase": true
+    },
+    {
+      "name": "keywords_line",
+      "regex": "^\\s*(?:Keywords?|Key\\s*words?)\\s*[:\\-].*$",
+      "replacement": "",
+      "ignorecase": true
+    }
+  ]
+}
